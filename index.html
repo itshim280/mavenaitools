@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07070d" />
+    <meta name="rating" content="general" />
+    <meta
+      name="description"
+      content="50+ free AI image and video tools curated by @big_maven1. Open models, web generators, and local apps, with what each one does and how to use it free."
+    />
+    <title>50+ Free AI Image &amp; Video Tools — by @big_maven1</title>
+    <meta property="og:title" content="50+ Free AI Tools" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <a class="creator" href="https://x.com/big_maven1" target="_blank" rel="noopener">
+        <img class="avatar" src="/assets/avatar.jpg" width="36" height="36" alt="" />
+        <span class="creator-text">
+          <strong>Maven</strong>
+          <span>@big_maven1</span>
+        </span>
+      </a>
+      <a
+        class="follow-pill"
+        href="https://x.com/intent/follow?screen_name=big_maven1"
+        target="_blank"
+        rel="noopener"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+          />
+        </svg>
+        Follow on X
+      </a>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <p class="eyebrow">
+          <span class="live-dot" aria-hidden="true"></span>
+          Live · Curated by @big_maven1
+        </p>
+        <h1>50+ Free AI <span class="grad">Image &amp; Video</span> Tools</h1>
+        <p class="subtitle">
+          Open models, web generators, and local apps for AI video, images, audio, and workflows —
+          what each one does and how to use it free.
+        </p>
+        <div class="stats" id="stats" aria-live="polite"></div>
+      </section>
+
+      <section class="gate" id="gate" aria-labelledby="gate-title">
+        <div class="preview" id="preview" aria-hidden="true"></div>
+        <div class="gate-modal">
+          <div class="lock-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path
+                fill="currentColor"
+                d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2zm-7-2a2 2 0 1 1 4 0v2h-4V7zm3 9.7V18h-2v-1.3a1.5 1.5 0 1 1 2 0z"
+              />
+            </svg>
+          </div>
+          <h2 id="gate-title">Unlock all 50+ tools</h2>
+          <p class="gate-lead">Two quick steps and the full directory is yours.</p>
+
+          <ol class="steps">
+            <li class="step" id="step-1">
+              <div class="step-head">
+                <span class="step-num" aria-hidden="true">1</span>
+                <div>
+                  <h3>Follow @big_maven1 on X</h3>
+                  <p>Tap the button, follow, then come back to this tab.</p>
+                </div>
+              </div>
+              <a
+                class="btn btn-primary"
+                id="follow-step"
+                href="https://x.com/big_maven1"
+                target="_blank"
+                rel="noopener"
+              >
+                Follow @big_maven1
+              </a>
+              <p class="step-status" id="step-1-status">Step 1 is waiting.</p>
+            </li>
+
+            <li class="step is-locked" id="step-2">
+              <div class="step-head">
+                <span class="step-num" aria-hidden="true">2</span>
+                <div>
+                  <h3>Paste @big_maven1’s X post link</h3>
+                  <p>Any public status URL from @big_maven1 unlocks the directory.</p>
+                </div>
+              </div>
+              <label class="sr-only" for="post-url">X post link</label>
+              <div class="paste-row">
+                <input
+                  id="post-url"
+                  type="url"
+                  inputmode="url"
+                  autocomplete="off"
+                  spellcheck="false"
+                  placeholder="https://x.com/big_maven1/status/…"
+                  disabled
+                />
+                <button class="btn btn-ghost" id="paste-btn" type="button" disabled>Paste</button>
+              </div>
+              <p class="field-msg" id="url-msg" role="status"></p>
+              <button class="btn btn-primary" id="verify-btn" type="button" disabled>
+                Verify &amp; Unlock Tools
+              </button>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="directory" id="directory" hidden>
+        <div class="toolbar">
+          <label class="sr-only" for="search">Search tools</label>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M10.5 3a7.5 7.5 0 0 1 5.92 12.09l4.24 4.25-1.42 1.41-4.24-4.24A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"
+              />
+            </svg>
+            <input
+              id="search"
+              type="search"
+              placeholder="Search tools, models, or apps"
+              autocomplete="off"
+            />
+          </div>
+          <div class="filters" id="filters" role="toolbar" aria-label="Filter tools"></div>
+          <p class="count" id="count" aria-live="polite"></p>
+        </div>
+        <div id="groups"></div>
+        <p class="empty" id="empty" hidden>No tools match that search.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Curated by Maven (@big_maven1).
+        <a href="https://x.com/intent/follow?screen_name=big_maven1" target="_blank" rel="noopener"
+          >Follow on X</a
+        >
+      </p>
+      <p class="fine">
+        Third-party tools. Free tiers and licences change, so check each official page before you
+        publish or sell what you make.
+      </p>
+    </footer>
+
+    <noscript>
+      <p class="noscript">Turn on JavaScript to unlock and browse the directory.</p>
+    </noscript>
+
+    <script src="/tools.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
